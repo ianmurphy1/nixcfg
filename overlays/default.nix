@@ -6,6 +6,7 @@
   (import ./mirror)
   (import ./zen-browser)
   (import ./ssh-ssm)
+  (import ./firmware)
   # (import ./nh)
   # (import ./python)
   # (import ./brlaser)
