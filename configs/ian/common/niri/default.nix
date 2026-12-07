@@ -73,7 +73,8 @@ in
       // https://yalter.github.io/niri/Configuration:-Outputs
       // Remember to uncomment the node by removing "/-"!
       ${lib.optionalString (hostname == "legion" || hostname == "nixos") ''
-        output "eDP-1" {
+        //# output "eDP-1" {
+        output "California Institute of Technology 0x1626 0x00006002" {
           // Uncomment this line to disable this output.
           // off
         
