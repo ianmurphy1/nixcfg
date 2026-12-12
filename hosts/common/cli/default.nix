@@ -22,6 +22,7 @@
     cloudflared
     miller
     parallel
+    pinact
   ] ++ (with pkgs.unstable; [
     man-pages
   ]);
