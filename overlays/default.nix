@@ -6,5 +6,4 @@
   (import ./mirror)
   (import ./zen-browser)
   (import ./ssh-ssm)
-  # (import ./linux-firmware)
 ]
